@@ -1,2 +1,2 @@
-# IntelliListAI
-IntelliListAI
+# AIToolGuide
+AIToolGuide
